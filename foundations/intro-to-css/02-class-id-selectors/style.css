@@ -1,1 +1,19 @@
-/* Add CSS Styling */
+#blue {
+    color: blue;
+    font-size: 36px;
+}
+
+#alien {
+    background-color: lightgreen;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.class1 {
+    background-color: rgb(255, 167, 167);
+    font-family: Verdana, "DejaVu Sans", sans-serif;
+}
+
+.class2 {
+    font-size: 24px;
+}
